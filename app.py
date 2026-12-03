@@ -24,6 +24,7 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
+
 # Custom Styling (Dark Industrial Aesthetic with Warm Cream & Obsidian)
 st.markdown("""
 <style>
