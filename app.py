@@ -1,5 +1,5 @@
 """
-GridPulse - Industrial SCADA & Microgrid Energy Management Dashboard
+GridPulse --- Industrial SCADA & Microgrid Energy Management Dashboard
 Interactive real-time operations console built with Streamlit.
 Includes:
 - Multi-plant industrial scenario presets
