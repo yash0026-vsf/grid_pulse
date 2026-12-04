@@ -1,5 +1,5 @@
 """
-GridPulse - Microgrid Physics & Industrial Digital Twin Engine
+GridPulse --- Microgrid Physics & Industrial Digital Twin Engine
 Models industrial factory loads (automotive stamping plant), rooftop solar PV dynamics,
 battery energy storage system (BESS) electrochemistry, and utility tariff structures.
 """   
